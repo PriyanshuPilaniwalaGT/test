@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+/* Design tokens: Grant Thornton brand values as supplied, then neutrals, then
+   SOC semantics. "Derived" shades are legibility tints, not supplied brand
+   values. Light is the default; ThemeProvider sets data-theme on <html>. */
+:root{
+  --gt-purple:#522e91;
+  --gt-dark:#11081d;
+  --gt-teal:#00838f;
+  --gt-red:#ce2c2c;
+
+  --app-bg:#f7f7f8;
+  --surface:#ffffff;
+  --surface-subtle:#fafafb;
+  --surface-hover:#f5f5f6;
+  --surface-selected:#f3f0f9;
+  --surface-disabled:#f2f2f3;
+  --border:#e7e7e9;
+  --border-strong:#d7d7da;
+  --text-primary:#171717;
+  --text-secondary:#666666;
+  --text-tertiary:#6b6b6b;
+  --text-disabled:#8a8a8a;
+  --accent:var(--gt-purple);
+  --accent-hover:#452679;
+  --accent-contrast:#ffffff;
+  --accent-text:var(--gt-purple);
+  --focus:var(--gt-purple);
+
+  /* Severity ramp: the same hex in both themes, for dots and charts. */
+  --critical:#ef4347;
+  --critical-dim:rgba(239,67,71,.14);
+  --high:#ff631c;
+  --high-dim:rgba(255,99,28,.14);
+  --medium:#f0b830;
+  --medium-dim:rgba(240,184,48,.14);
+  --safe:#40b636;
+  --safe-dim:rgba(64,182,54,.14);
+
+  /* Text-safe verdict colours (derived, except malicious). */
+  --verdict-malicious:var(--gt-red);
+  --verdict-suspicious:#a8480f;
+  --verdict-benign:#4a7512;
+  --verdict-unknown:#666666;
+  --verdict-running:#00717b;
+
+  --ai:var(--gt-purple);
+  --ai-bg:#fbfafd;
+  --chart-1:var(--gt-purple);
+  --chart-1-soft:#e4ddf0;
+  --map-dot:#cdbfe6;
+  --shadow-pop:rgba(23,23,23,.10);
+
+  --font-ui:"GT Walsheim","DM Sans",ui-sans-serif,system-ui,"Segoe UI",sans-serif;
+  --font-mono:"IBM Plex Mono",ui-monospace,"Cascadia Mono",Consolas,monospace;
+
+  --radius-sm:6px;
+  --radius-md:8px;
+  --radius-lg:12px;
+  --radius-xl:16px;
+  --motion-fast:140ms ease;
+  --motion-enter-ease:cubic-bezier(.2,.7,.2,1);
+  color-scheme:light;
+}
+
+:root[data-theme="dark"]{
+  --app-bg:#161616;
+  --surface:#1c1c1c;
+  --surface-subtle:#202020;
+  --surface-hover:#262626;
+  --surface-selected:#2a2536;
+  --surface-disabled:#242424;
+  --border:#2e2e2e;
+  --border-strong:#3d3d3d;
+  --text-primary:#f2f2f2;
+  --text-secondary:#b5b5b5;
+  --text-tertiary:#a0a0a0;
+  --text-disabled:#6e6e6e;
+  --accent:#6b45b5;
+  --accent-hover:#7d57c7;
+  --accent-text:#bca8e6;
+  --focus:#bca8e6;
+  --verdict-malicious:#ff8a8a;
+  --verdict-suspicious:#ffb088;
+  --verdict-benign:#b5dc7c;
+  --verdict-unknown:#b5b5b5;
+  --verdict-running:#7ccfd7;
+  --ai:#bca8e6;
+  --ai-bg:#201d27;
+  --chart-1:#8f73ce;
+  --chart-1-soft:#352e45;
+  --map-dot:#4f4170;
+  --shadow-pop:rgba(0,0,0,.5);
+  color-scheme:dark;
+}

@@ -1,0 +1,35 @@
+/* Universal reset: the small set of styles that apply everywhere, regardless
+   of which screen is showing. Design tokens live in theme.css; everything else
+   lives co-located with the component that owns it, or in primitives.css when
+   more than one component shares it. */
+
+*,*::before,*::after{box-sizing:border-box;}
+html,body,#root{min-height:100%;}
+h1,h2,h3,h4,p,dl,dd,ul,ol,pre,figure{margin:0;padding:0;}
+ul,ol{list-style:none;}
+body{
+  margin:0;
+  background:var(--app-bg);
+  color:var(--text-primary);
+  font-family:var(--font-ui);
+  font-size:14px;
+  line-height:20px;
+  font-variant-numeric:tabular-nums;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  transition:background-color 200ms ease,color 200ms ease;
+}
+a{color:var(--accent-text);text-decoration:none;transition:color var(--motion-fast);}
+a:hover{text-decoration:underline;text-underline-offset:2px;}
+button,input,select,textarea{font:inherit;color:inherit;}
+button{cursor:pointer;}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:var(--radius-sm);}
+::selection{background:var(--accent);color:var(--accent-contrast);}
+::-webkit-scrollbar{width:9px;height:9px;}
+::-webkit-scrollbar-track{background:transparent;}
+::-webkit-scrollbar-thumb{background:var(--border-strong);border-radius:5px;}
+details>summary{cursor:pointer;font-size:13px;color:var(--accent-text);width:fit-content;}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;}
+}

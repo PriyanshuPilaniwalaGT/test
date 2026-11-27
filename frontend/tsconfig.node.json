@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "skipLibCheck": true,
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "allowSyntheticDefaultImports": true,
+    // Composite projects must emit, but there's no reason for that output
+    // to land next to vite.config.ts itself — a stale vite.config.js there
+    // silently shadows live edits to the .ts source the next time Vite
+    // starts (Vite's config loader picks .js over .ts when both exist).
+    "outDir": "./node_modules/.tsbuild-node"
+  },
+  "include": ["vite.config.ts"]
+}

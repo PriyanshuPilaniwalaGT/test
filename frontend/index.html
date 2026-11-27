@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- frame-ancestors is intentionally not set here — the meta form of
+         CSP does not support it. It is enforced instead via
+         staticwebapp.config.json's globalHeaders. login.microsoftonline.com
+         is allowed for the MSAL (Entra ID SSO) token and silent-renew calls. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://login.microsoftonline.com; frame-src https://login.microsoftonline.com; object-src 'none'; base-uri 'self'; form-action 'self';"
+    />
+    <link rel="icon" type="image/png" href="/src/assets/Primary Favicon.png" />
+    <title>Queue Management Agent · FusionAI Hub</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

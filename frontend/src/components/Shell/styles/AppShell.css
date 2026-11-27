@@ -1,0 +1,9 @@
+.app-shell{min-height:100vh;display:grid;grid-template-columns:auto minmax(0,1fr);}
+.app-shell-main{display:flex;flex-direction:column;min-width:0;padding:0 8px 8px 0;}
+.app-canvas{flex:1 1 auto;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-xl);min-width:0;overflow:clip;transition:background-color 200ms ease,border-color 200ms ease;}
+
+@media (max-width:720px){
+  .app-shell{grid-template-columns:minmax(0,1fr);}
+  .app-shell-main{padding:0;}
+  .app-canvas{border-radius:0;border-width:1px 0 0;}
+}
